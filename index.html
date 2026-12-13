@@ -1,13 +1,307 @@
+<!-- index.html -->
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Emprendimiento
-    <link rel="stylesheet" href="">    
-    </title>
+    <title>ONÍRICA | Galería de Arte Surrealista</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@200;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+    <div class="ambient-glow"></div>
+
+    <header class="navbar">
+        <div class="logo">ONÍRICA</div>
+        <nav>
+            <a href="#coleccion">Colección</a>
+            <a href="#manifiesto">Manifiesto</a>
+            <a href="#contacto">Adquisiciones</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="subtitle">ARTE EXCLUSIVO & SUBCONSCIENTE</span>
+            <h1>Donde la realidad se disuelve en <em>sueños</em></h1>
+            <p>Obras surrealistas originales creadas para desafiar la percepción y transformar tus espacios en portales hacia lo imposible.</p>
+            <a href="#coleccion" class="btn-primary">Explorar la Galería</a>
+        </div>
+        <div class="hero-visual">
+            <div class="surreal-orb"></div>
+            <div class="hero-frame">
+                <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?q=80&w=1000&auto=format&fit=crop" alt="Obra destacada surrealista">
+            </div>
+        </div>
+    </section>
+
+    <section id="coleccion" class="gallery-section">
+        <div class="section-header">
+            <h2>Colección Curada</h2>
+            <div class="divider"></div>
+        </div>
+
+        <div class="gallery-grid">
+            <article class="art-card">
+                <div class="art-image">
+                    <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?q=80&w=800&auto=format&fit=crop" alt="El Tiempo Líquido">
+                    <div class="art-overlay">
+                        <a href="https://wa.me/5412345678?text=Hola,%20me%20interesa%20la%20obra%20'El%20Tiempo%20Líquido'" target="_blank" class="btn-inquire">Consultar Obra</a>
+                    </div>
+                </div>
+                <div class="art-info">
+                    <h3>El Tiempo Líquido</h3>
+                    <p class="specs">Óleo sobre lienzo • 120 x 90 cm</p>
+                    <span class="price">$1,450 USD</span>
+                </div>
+            </article>
+
+            <article class="art-card featured-card">
+                <div class="art-image">
+                    <img src="https://images.unsplash.com/photo-1549490349-8643362247b5?q=80&w=800&auto=format&fit=crop" alt="Arquitectura del Eco">
+                    <div class="art-overlay">
+                        <a href="https://wa.me/5412345678?text=Hola,%20me%20interesa%20la%20obra%20'Arquitectura%20del%20Eco'" target="_blank" class="btn-inquire">Consultar Obra</a>
+                    </div>
+                </div>
+                <div class="art-info">
+                    <h3>Arquitectura del Eco</h3>
+                    <p class="specs">Técnica mixta • 150 x 100 cm</p>
+                    <span class="price">$2,100 USD</span>
+                </div>
+            </article>
+
+            <article class="art-card">
+                <div class="art-image">
+                    <img src="https://images.unsplash.com/photo-1518640467707-6811f4a6ab73?q=80&w=800&auto=format&fit=crop" alt="Mirada Astral">
+                    <div class="art-overlay">
+                        <a href="https://wa.me/5412345678?text=Hola,%20me%20interesa%20la%20obra%20'Mirada%20Astral'" target="_blank" class="btn-inquire">Consultar Obra</a>
+                    </div>
+                </div>
+                <div class="art-info">
+                    <h3>Mirada Astral</h3>
+                    <p class="specs">Acrílico y pan de oro • 100 x 100 cm</p>
+                    <span class="price">$1,800 USD</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="manifiesto" class="manifesto-section">
+        <div class="manifesto-box">
+            <span class="quote-mark">“</span>
+            <p>No pintamos lo que ven los ojos, sino lo que susurra la mente cuando se apaga la lógica. Cada cuadro es una pieza única con certificado de autenticidad.</p>
+        </div>
+    </section>
+
+    <footer id="contacto" class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">ONÍRICA</div>
+            <p class="motivational-quote">"Cada sueño que te atreves a imaginar es el boceto de una nueva realidad; nunca dejes de crear lo imposible."</p>
+            <div class="footer-bottom">
+                <span>© 2026 Galería Onírica. Todos los derechos reservados.</span>
+                <span>Envíos internacionales asegurados</span>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5412345678?text=Hola,%20quisiera%20más%20información%20sobre%20los%20cuadros%20surrealistas." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <svg viewBox="0 0 32 32" class="whatsapp-icon">
+            <path d="M16 2C8.28 2 2 8.28 2 16c0 2.46.64 4.86 1.86 6.98L2 30l7.22-1.89A13.93 13.93 0 0 0 16 30c7.72 0 14-6.28 14-14S23.72 2 16 2zm0 25.46c-2.16 0-4.28-.58-6.13-1.68l-.44-.26-4.56 1.19 1.22-4.44-.29-.46A11.42 11.42 0 0 1 4.54 16C4.54 9.68 9.68 4.54 16 4.54S27.46 9.68 27.46 16 22.32 27.46 16 27.46zm6.28-8.57c-.34-.17-2.04-1.01-2.35-1.12-.32-.12-.55-.17-.78.17-.23.34-.89 1.12-1.09 1.35-.2.23-.4.26-.75.09-.34-.17-1.45-.53-2.76-1.7-1.02-.91-1.71-2.03-1.91-2.38-.2-.34-.02-.53.15-.7.15-.15.34-.4.52-.6.17-.2.23-.34.34-.57.12-.23.06-.43-.03-.6-.09-.17-.78-1.87-1.06-2.56-.28-.67-.57-.58-.78-.59h-.66c-.23 0-.6.09-.92.43-.32.34-1.21 1.18-1.21 2.88s1.24 3.34 1.41 3.57c.17.23 2.44 3.72 5.91 5.22.83.36 1.47.57 1.97.73.83.26 1.58.23 2.18.14.66-.1 2.04-.83 2.33-1.64.29-.8.29-1.49.2-1.64-.08-.14-.31-.23-.65-.4z"/>
+        </svg>
+        <span class="whatsapp-tooltip">¿Hablamos de arte?</span>
+    </a>
+
+</body>
+</html><!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONÍRICA | Galería de Arte Surrealista</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@200;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="ambient-glow"></div>
+
+    <header class="navbar">
+        <div class="logo">ONÍRICA</div>
+        <nav>
+            <a href="#coleccion">Colección</a>
+            <a href="#manifiesto">Manifiesto</a>
+            <a href="#contacto">Adquisiciones</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="subtitle">ARTE EXCLUSIVO & SUBCONSCIENTE</span>
+            <h1>Donde la realidad se disuelve en <em>sueños</em></h1>
+            <p>Obras surrealistas originales creadas para desafiar la percepción y transformar tus espacios en portales hacia lo imposible.</p>
+            <a href="#coleccion" class="btn-primary">Explorar la Galería</a>
+        </div>
+        <div class="hero-visual">
+            <div class="surreal-orb"></div>
+            <div class="hero-frame">
+                <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?q=80&w=1000&auto=format&fit=crop" alt="Obra destacada surrealista">
+            </div>
+        </div>
+    </section>
+
+    <section id="coleccion" class="gallery-section">
+        <div class="section-header">
+            <h2>Colección Curada</h2>
+            <div class="divider"></div>
+        </div>
+
+        <div class="gallery-grid">
+            <!-- TARJETA 1 -->
+            <article class="art-card-scene">
+                <input type="checkbox" id="flip-1" class="flip-toggle">
+                <div class="art-card-inner">
+                    <!-- FRENTE -->
+                    <div class="art-card-front">
+                        <div class="art-image">
+                            <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?q=80&w=800&auto=format&fit=crop" alt="El Tiempo Líquido">
+                            <div class="art-overlay">
+                                <label for="flip-1" class="btn-inquire">Consultar Obra</label>
+                            </div>
+                        </div>
+                        <div class="art-info">
+                            <h3>El Tiempo Líquido</h3>
+                            <p class="specs">Óleo sobre lienzo • 120 x 90 cm</p>
+                            <span class="price">$1,450 USD</span>
+                        </div>
+                    </div>
+                    <!-- DORSO (DETALLE) -->
+                    <div class="art-card-back" style="--bg-art: url('https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?q=80&w=800&auto=format&fit=crop');">
+                        <div class="back-content">
+                            <span class="back-tag">FICHA DE OBRA • 01</span>
+                            <h3>El Tiempo Líquido</h3>
+                            <div class="back-divider"></div>
+                            <p class="back-description">Una exploración visual sobre la fragilidad de la memoria y las horas que se derriten frente al subconsciente.</p>
+                            <ul class="back-details">
+                                <li><strong>Técnica:</strong> Óleo sobre lino belga</li>
+                                <li><strong>Dimensiones:</strong> 120 x 90 cm</li>
+                                <li><strong>Edición:</strong> Pieza Única (1/1)</li>
+                                <li><strong>Incluye:</strong> Certificado firmado</li>
+                            </ul>
+                            <span class="back-price">$1,450 USD</span>
+                            <a href="https://wa.me/5412345678?text=Hola,%20deseo%20adquirir%20la%20obra%20'El%20Tiempo%20Líquido'" target="_blank" class="btn-whatsapp-card">Adquirir por WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- TARJETA 2 (DESTACADA) -->
+            <article class="art-card-scene featured-card">
+                <input type="checkbox" id="flip-2" class="flip-toggle">
+                <div class="art-card-inner">
+                    <!-- FRENTE -->
+                    <div class="art-card-front">
+                        <div class="art-image">
+                            <img src="https://images.unsplash.com/photo-1549490349-8643362247b5?q=80&w=800&auto=format&fit=crop" alt="Arquitectura del Eco">
+                            <div class="art-overlay">
+                                <label for="flip-2" class="btn-inquire">Consultar Obra</label>
+                            </div>
+                        </div>
+                        <div class="art-info">
+                            <h3>Arquitectura del Eco</h3>
+                            <p class="specs">Técnica mixta • 150 x 100 cm</p>
+                            <span class="price">$2,100 USD</span>
+                        </div>
+                    </div>
+                    <!-- DORSO (DETALLE) -->
+                    <div class="art-card-back" style="--bg-art: url('https://images.unsplash.com/photo-1549490349-8643362247b5?q=80&w=800&auto=format&fit=crop');">
+                        <div class="back-content">
+                            <span class="back-tag">OBRA MAESTRA • 02</span>
+                            <h3>Arquitectura del Eco</h3>
+                            <div class="back-divider"></div>
+                            <p class="back-description">Laberintos imposibles donde los pensamientos resuenan en geometrías suspendidas entre la vigilia y el sueño.</p>
+                            <ul class="back-details">
+                                <li><strong>Técnica:</strong> Técnica mixta y pigmentos</li>
+                                <li><strong>Dimensiones:</strong> 150 x 100 cm</li>
+                                <li><strong>Edición:</strong> Pieza Única (1/1)</li>
+                                <li><strong>Incluye:</strong> Marco flotante y certificado</li>
+                            </ul>
+                            <span class="back-price">$2,100 USD</span>
+                            <a href="https://wa.me/5412345678?text=Hola,%20deseo%20adquirir%20la%20obra%20'Arquitectura%20del%20Eco'" target="_blank" class="btn-whatsapp-card">Adquirir por WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- TARJETA 3 -->
+            <article class="art-card-scene">
+                <input type="checkbox" id="flip-3" class="flip-toggle">
+                <div class="art-card-inner">
+                    <!-- FRENTE -->
+                    <div class="art-card-front">
+                        <div class="art-image">
+                            <img src="https://images.unsplash.com/photo-1518640467707-6811f4a6ab73?q=80&w=800&auto=format&fit=crop" alt="Mirada Astral">
+                            <div class="art-overlay">
+                                <label for="flip-3" class="btn-inquire">Consultar Obra</label>
+                            </div>
+                        </div>
+                        <div class="art-info">
+                            <h3>Mirada Astral</h3>
+                            <p class="specs">Acrílico y pan de oro • 100 x 100 cm</p>
+                            <span class="price">$1,800 USD</span>
+                        </div>
+                    </div>
+                    <!-- DORSO (DETALLE) -->
+                    <div class="art-card-back" style="--bg-art: url('https://images.unsplash.com/photo-1518640467707-6811f4a6ab73?q=80&w=800&auto=format&fit=crop');">
+                        <div class="back-content">
+                            <span class="back-tag">FICHA DE OBRA • 03</span>
+                            <h3>Mirada Astral</h3>
+                            <div class="back-divider"></div>
+                            <p class="back-description">Un portal dorado hacia lo intangible, diseñado para capturar la luz ambiental y mutar según el ángulo del observador.</p>
+                            <ul class="back-details">
+                                <li><strong>Técnica:</strong> Acrílico y pan de oro 24k</li>
+                                <li><strong>Dimensiones:</strong> 100 x 100 cm</li>
+                                <li><strong>Edición:</strong> Pieza Única (1/1)</li>
+                                <li><strong>Incluye:</strong> Certificado firmado</li>
+                            </ul>
+                            <span class="back-price">$1,800 USD</span>
+                            <a href="https://wa.me/5412345678?text=Hola,%20deseo%20adquirir%20la%20obra%20'Mirada%20Astral'" target="_blank" class="btn-whatsapp-card">Adquirir por WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="manifiesto" class="manifesto-section">
+        <div class="manifesto-box">
+            <span class="quote-mark">“</span>
+            <p>No pintamos lo que ven los ojos, sino lo que susurra la mente cuando se apaga la lógica. Cada cuadro es una pieza única con certificado de autenticidad.</p>
+        </div>
+    </section>
+
+    <footer id="contacto" class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">ONÍRICA</div>
+            <p class="motivational-quote">"Cada sueño que te atreves a imaginar es el boceto de una nueva realidad; nunca dejes de crear lo imposible."</p>
+            <div class="footer-bottom">
+                <span>© 2026 Galería Onírica. Todos los derechos reservados.</span>
+                <span>Envíos internacionales asegurados</span>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5412345678?text=Hola,%20quisiera%20más%20información%20sobre%20los%20cuadros%20surrealistas." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <svg viewBox="0 0 32 32" class="whatsapp-icon">
+            <path d="M16 2C8.28 2 2 8.28 2 16c0 2.46.64 4.86 1.86 6.98L2 30l7.22-1.89A13.93 13.93 0 0 0 16 30c7.72 0 14-6.28 14-14S23.72 2 16 2zm0 25.46c-2.16 0-4.28-.58-6.13-1.68l-.44-.26-4.56 1.19 1.22-4.44-.29-.46A11.42 11.42 0 0 1 4.54 16C4.54 9.68 9.68 4.54 16 4.54S27.46 9.68 27.46 16 22.32 27.46 16 27.46zm6.28-8.57c-.34-.17-2.04-1.01-2.35-1.12-.32-.12-.55-.17-.78.17-.23.34-.89 1.12-1.09 1.35-.2.23-.4.26-.75.09-.34-.17-1.45-.53-2.76-1.7-1.02-.91-1.71-2.03-1.91-2.38-.2-.34-.02-.53.15-.7.15-.15.34-.4.52-.6.17-.2.23-.34.34-.57.12-.23.06-.43-.03-.6-.09-.17-.78-1.87-1.06-2.56-.28-.67-.57-.58-.78-.59h-.66c-.23 0-.6.09-.92.43-.32.34-1.21 1.18-1.21 2.88s1.24 3.34 1.41 3.57c.17.23 2.44 3.72 5.91 5.22.83.36 1.47.57 1.97.73.83.26 1.58.23 2.18.14.66-.1 2.04-.83 2.33-1.64.29-.8.29-1.49.2-1.64-.08-.14-.31-.23-.65-.4z"/>
+        </svg>
+        <span class="whatsapp-tooltip">¿Hablamos de arte?</span>
+    </a>
+
 </body>
 </html>
